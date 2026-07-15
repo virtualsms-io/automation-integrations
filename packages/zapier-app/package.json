@@ -2,7 +2,7 @@
   "name": "@virtualsms/zapier-app",
   "version": "1.0.4",
   "private": true,
-  "description": "Zapier integration for VirtualSMS — real-SIM SMS verification across 145+ countries and 2,500+ services. Buy disposable phone numbers, receive OTP codes via webhook or polling, manage rentals.",
+  "description": "Zapier integration for VirtualSMS — real-SIM SMS verification across 145+ countries and 2,500+ services. Buy disposable phone numbers, receive OTP codes via webhook or polling.",
   "license": "MIT",
   "author": "VirtualSMS <dev@virtualsms.io>",
   "homepage": "https://virtualsms.io",
