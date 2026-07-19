@@ -1,7 +1,7 @@
 {
   "name": "@activepieces/piece-virtualsms",
   "version": "0.1.0",
-  "description": "Activepieces piece for VirtualSMS — real-SIM SMS verification across 145+ countries and 2,500+ services. Buy disposable phone numbers, receive OTP codes via webhook or polling, manage rentals.",
+  "description": "Activepieces piece for VirtualSMS — real-SIM SMS verification across 145+ countries and 2,500+ services. Buy disposable phone numbers, receive OTP codes via webhook or polling.",
   "license": "MIT",
   "homepage": "https://virtualsms.io",
   "author": "VirtualSMS <dev@virtualsms.io>",
